@@ -1,0 +1,19 @@
+{
+  "name": "aimefo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Meeting Form Assistant — privacy-first questionnaire autofill from meeting transcripts",
+  "scripts": {
+    "dev": "pnpm --filter @aimefo/web dev",
+    "build": "pnpm --filter @aimefo/web build",
+    "start": "pnpm --filter @aimefo/web start",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "test:ci": "pnpm -r test:ci",
+    "test:e2e": "pnpm --filter @aimefo/web test:e2e"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
